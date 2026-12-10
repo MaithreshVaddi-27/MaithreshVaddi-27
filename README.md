@@ -31,7 +31,7 @@ I build local-first AI tools in Python and TypeScript. Code handles the determin
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/03-proof-strip-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="./assets/03-proof-strip-light.svg"/>
-    <img src="./assets/03-proof-strip-dark.svg" alt="Proof strip: 6 featured projects, about 1,200 tests, 52 agent skills, 13 automations" width="100%"/>
+    <img src="./assets/03-proof-strip-dark.svg" alt="Proof strip: 5 featured projects, about 1,300 tests, 52 agent skills, 13 automations" width="100%"/>
   </picture>
 </p>
 
