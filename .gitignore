@@ -36,6 +36,9 @@ dist/
 # Local avatar experiments — options only, never commit
 assets/avatar-options/
 
+# Local project clones workspace — never commit into the profile repo
+My-Work/
+
 # Logs
 *.log
 npm-debug.log*
