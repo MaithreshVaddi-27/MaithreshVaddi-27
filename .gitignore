@@ -33,6 +33,9 @@ design-exploration/
 # CI-generated arcade output (lives on the `output` branch, never on main)
 dist/
 
+# Local avatar experiments — options only, never commit
+assets/avatar-options/
+
 # Logs
 *.log
 npm-debug.log*
