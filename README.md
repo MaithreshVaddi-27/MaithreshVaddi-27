@@ -104,6 +104,8 @@ The short version, by job:
 
 B.Tech CSE at Keshav Memorial Institute of Technology, Hyderabad (2023–2027). CGPA 8.0/10.
 
+My GitHub activity, drawn as a contribution graph (Pac-Man is chasing every square that has a commit behind it).
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MaithreshVaddi-27/MaithreshVaddi-27/output/pacman-contribution-graph-dark.svg?palette=cobalt"/>
