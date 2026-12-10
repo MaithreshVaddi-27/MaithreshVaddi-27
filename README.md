@@ -19,6 +19,14 @@ Final-year B.Tech CSE student (KMIT, Hyderabad) · Open to AI/ML and Backend Eng
 
 I build local-first AI tools in Python and TypeScript. Code handles the deterministic parts: routing, filtering, hashing, state. The model only does fuzzy reasoning, and I check its output before it counts as an answer.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/02-system-topology-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/02-system-topology-light.svg"/>
+    <img src="./assets/02-system-topology-dark.svg" alt="System architecture linking local inference runtimes, verification kernel, and downstream applications and automations" width="100%"/>
+  </picture>
+</p>
+
 ---
 
 ## Selected work
@@ -87,3 +95,11 @@ The short version, by job:
 ## Background
 
 B.Tech CSE at Keshav Memorial Institute of Technology, Hyderabad (2023–2027). CGPA 8.0/10.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MaithreshVaddi-27/MaithreshVaddi-27/output/pacman-contribution-graph-dark.svg?palette=cobalt"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MaithreshVaddi-27/MaithreshVaddi-27/output/pacman-contribution-graph.svg?palette=cobalt"/>
+    <img src="https://raw.githubusercontent.com/MaithreshVaddi-27/MaithreshVaddi-27/output/pacman-contribution-graph.svg?palette=cobalt" alt="GitHub contribution activity graph" width="100%"/>
+  </picture>
+</p>

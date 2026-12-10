@@ -1,11 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" role="img" width="760" height="176" viewBox="0 0 760 176">
   <title>Maithresh Vaddi: Verifiable AI systems, built from first principles (Dark)</title>
+  <style>
+    .bar{animation:barpulse 2.8s ease-in-out infinite}
+    @keyframes barpulse{0%,100%{opacity:1}50%{opacity:.55}}
+    @media (prefers-reduced-motion:reduce){.bar{animation:none}}
+  </style>
   <rect width="760" height="176" rx="10" fill="#0B0D11" stroke="#202634" stroke-width="1"/>
 
   <!-- Verified Monolith mark matching maithresh.pages.dev -->
   <g transform="translate(26 18) scale(0.095)">
     <path fill="#F4F2ED" d="M22 40 H66 L124 109.3 L162 40 V104 L124 173.3 L66 104 V216 H22 Z"/>
-    <path fill="#60A5FA" d="M186 40 H232 V216 H186 Z"/>
+    <path class="bar" fill="#60A5FA" d="M186 40 H232 V216 H186 Z"/>
   </g>
   <text x="58" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#CBD5E1">maithresh.pages.dev</text>
   <text x="734" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#94A3B8" text-anchor="end">AI/ML &amp; BACKEND · HYDERABAD, IN</text>
