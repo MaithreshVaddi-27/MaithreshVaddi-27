@@ -36,27 +36,27 @@ Interactive stage simulators and architecture notes live at [maithresh.pages.dev
 
 - **[TrustRAG](https://github.com/MaithreshVaddi-27/TrustRAG)** (FastAPI, LangGraph, Qdrant, MongoDB 7, ONNX Runtime)
 
-  Local-first RAG workbench: torch-free ONNX (`bge-small`) embeddings, BM25 fusion, `int8` reranking. Draft claims are split into SPO triples and NLI-checked (`SUPPORTED` / `CONTRADICTED` / `NEUTRAL`), SHA-256 audited, given at most two LangGraph recovery passes, then answered or `ABSTAIN`. ~835 test cases, MCP server interface, k6: 7,282 requests at p95 9.28ms (300ms target).
+  I built TrustRAG because a fluent answer with a fake citation is worse than no answer at all. Every claim is checked against retrieved evidence before it ships — supported, contradicted, or withheld (`ABSTAIN`). Torch-free ONNX embeddings, BM25 fusion, SHA-256 audit trail. ~835 test cases; a k6 load run held p95 at 9.28ms against a 300ms target.
 
 - **[Agentic DocuChat](https://github.com/MaithreshVaddi-27/MCP_Agentic_DocuChat)** (Ollama, llama.cpp, MLX, ChromaDB, Composio MCP)
 
-  Offline PDF Q&A anchored to exact source pages: `%PDF-` magic-byte validation, stale-index fingerprinting, TOON chunk packing, one shared MMR pass for generation and citations. 102 unittest cases with DeepEval checks.
+  I wanted PDF answers I could actually verify, so DocuChat pins every reply to its exact source pages and runs fully offline — and it rejects stale indexes instead of quietly answering from them. 102 unittest cases, DeepEval checks.
 
 - **[Resume Crew](https://github.com/MaithreshVaddi-27/Resume_Crew)** (CrewAI 1.15.11, MLX-LM, Ollama, Gradio, Docker)
 
-  Evidence-only resume-to-JD matcher that refuses ungrounded edits; writes 9 artifacts per run (PDF, DOCX, MD, gap report, `run_meta.json`). 52 pytest cases, telemetry disabled, staged writes, `--check-hardware` gate.
+  Most resume tools will happily invent experience for you. Resume Crew refuses to — it only rewrites what's actually evidenced in your resume and the job description, then exports nine artifacts (PDF, DOCX, MD, gap report…) you can inspect. 52 tests, telemetry off by default.
 
 - **[CareerOS-Pro](https://github.com/MaithreshVaddi-27/CareerOS-Pro)** (FastAPI, MySQL 8, Qdrant, React 19)
 
-  Self-hosted job tracker: 6 sources plus async scraping, deterministic normalization where missing fields stay `unknown`, `url_hash`/`content_hash` dedup, LangGraph `human_review` gate before applying. 17 test files (~218 functions), pinned Ruff and `oxlint`.
+  Hunting across six job boards got messy, so I built one local tracker that normalizes every listing the same way — missing fields stay honestly `unknown` — dedups by hash, and puts a human review gate before anything gets applied. 17 test files, ~218 functions.
 
 - **[MCP Agents Suite](https://github.com/MaithreshVaddi-27/MCP_SkillMap_Agent)** (LangChain, LangGraph, Composio MCP, Gemini)
 
-  Four multi-turn CLI agents built with retry/backoff and thread memory: [SkillMap](https://github.com/MaithreshVaddi-27/MCP_SkillMap_Agent) (Tavily + JSearch), [SalaryInsights](https://github.com/MaithreshVaddi-27/MCP_SalaryInsights_Agent) (Firecrawl), [CourseFinder](https://github.com/MaithreshVaddi-27/MCP_CourseFinder_Agent) (Tavily + YouTube), and [Inbox Summarizer](https://github.com/MaithreshVaddi-27/MCP_Email_Inbox_Summarizer) (restricted to Gmail drafts).
+  Four small CLI agents I built to learn MCP tool-calling properly — each talks to live services, remembers the conversation, and backs off when an API hiccups: [SkillMap](https://github.com/MaithreshVaddi-27/MCP_SkillMap_Agent) (Tavily + JSearch), [SalaryInsights](https://github.com/MaithreshVaddi-27/MCP_SalaryInsights_Agent) (Firecrawl), [CourseFinder](https://github.com/MaithreshVaddi-27/MCP_CourseFinder_Agent) (Tavily + YouTube), and [Inbox Summarizer](https://github.com/MaithreshVaddi-27/MCP_Email_Inbox_Summarizer) (drafts only, never sends).
 
 - **[open-skillbook](https://github.com/MaithreshVaddi-27/open-skillbook)** (Python stdlib only, zero dependencies)
 
-  52 portable `SKILL.md` playbooks for coding agents (Claude Code, Codex, OpenCode, Cursor), each paired with a deterministic auditor instead of a checklist — WCAG contrast, SQL migration locks, auth boundaries, circular imports. 52 golden cases, CI-validated across Ubuntu, macOS, and Windows.
+  I kept catching coding agents guessing instead of checking, so I wrote open-skillbook: 52 skill playbooks for Claude Code, Codex, OpenCode, and Cursor where every rule comes with a small Python auditor that actually verifies it — contrast ratios, migration locks, auth boundaries. Zero dependencies, CI-checked on Ubuntu, macOS, and Windows.
 
 ---
 
@@ -82,11 +82,12 @@ Interactive stage simulators and architecture notes live at [maithresh.pages.dev
 
 ## Toolchain
 
-| Area | Primary tools |
+| Area | What I actually use, project by project |
 |---|---|
-| Retrieval & Agents | LangGraph, LangChain, CrewAI, Composio MCP, Retell AI, Qdrant, ChromaDB, ONNX Runtime, Ollama, llama.cpp, MLX, Gemini |
-| Backend & Data | Python, TypeScript, SQL, FastAPI, Granian, Flask, Node.js, MySQL 8, MongoDB 7, Redis, SQLite |
-| Automation & Testing | n8n, Make.com, Docker Compose, pytest, Playwright, k6, Ruff, oxlint, Bandit, Trivy, GitHub Actions, React 19, Gradio |
+| AI, retrieval & agents | LangGraph, LangChain, CrewAI, MCP (official SDK + Composio), Qdrant, ChromaDB, ONNX Runtime, Ollama / llama.cpp / MLX, Gemini, Retell AI |
+| Backend & data | Python, TypeScript, FastAPI, Flask, Node.js, SQLAlchemy, Pydantic, MySQL 8, MongoDB 7, Redis, SQLite, Gradio |
+| Frontend | React 18/19, Vite, Tailwind CSS — and GSAP + Lenis on my portfolio |
+| Automation & testing | n8n, Make.com, Docker, pytest, Vitest, Playwright, k6, Ruff, Bandit, GitHub Actions |
 
 ---
 
