@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="760" height="132" viewBox="0 0 760 132">
+  <title>Proof strip: 6 featured projects, about 1,200 tests, 52 agent skills, 13 automations (Dark)</title>
+  <style>
+    .col{animation:fadeUp .55s ease-out both}
+    .c1{animation-delay:.05s}.c2{animation-delay:.17s}.c3{animation-delay:.29s}.c4{animation-delay:.41s}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+    .bar{transform-box:fill-box;transform-origin:left center;animation:grow .7s cubic-bezier(.16,1,.3,1) both}
+    .b1{animation-delay:.15s}.b2{animation-delay:.27s}.b3{animation-delay:.39s}.b4{animation-delay:.51s}
+    @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    @media (prefers-reduced-motion:reduce){.col,.bar{animation:none}}
+  </style>
+  <rect width="760" height="132" rx="10" fill="#0B0D11" stroke="#202634" stroke-width="1"/>
+
+  <line x1="202" y1="24" x2="202" y2="108" stroke="#202634" stroke-width="1"/>
+  <line x1="390" y1="24" x2="390" y2="108" stroke="#202634" stroke-width="1"/>
+  <line x1="578" y1="24" x2="578" y2="108" stroke="#202634" stroke-width="1"/>
+
+  <g class="col c1">
+    <rect class="bar b1" x="24" y="26" width="34" height="3" fill="#60A5FA"/>
+    <text x="24" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.8" fill="#93C5FD">FEATURED PROJECTS</text>
+    <text x="24" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#F4F2ED">6</text>
+    <text x="24" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#94A3B8">systems worth your time</text>
+  </g>
+
+  <g class="col c2">
+    <rect class="bar b2" x="214" y="26" width="34" height="3" fill="#60A5FA"/>
+    <text x="214" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.8" fill="#93C5FD">TESTS WRITTEN</text>
+    <text x="214" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#F4F2ED">~1,200</text>
+    <text x="214" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#94A3B8">across the flagship repos</text>
+  </g>
+
+  <g class="col c3">
+    <rect class="bar b3" x="402" y="26" width="34" height="3" fill="#60A5FA"/>
+    <text x="402" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.8" fill="#93C5FD">AGENT SKILLS</text>
+    <text x="402" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#F4F2ED">52</text>
+    <text x="402" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#94A3B8">playbooks with auditors</text>
+  </g>
+
+  <g class="col c4">
+    <rect class="bar b4" x="590" y="26" width="34" height="3" fill="#60A5FA"/>
+    <text x="590" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.8" fill="#93C5FD">AUTOMATIONS</text>
+    <text x="590" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#F4F2ED">13</text>
+    <text x="590" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#94A3B8">flows actually wired up</text>
+  </g>
+</svg>

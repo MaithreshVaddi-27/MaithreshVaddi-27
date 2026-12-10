@@ -1,11 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" role="img" width="760" height="212" viewBox="0 0 760 212">
   <title>System Architecture Topology: Local Runtime, Verification Kernel, and Downstream Runners (Dark)</title>
   <style>
-    .flow{stroke-dasharray:5 4;animation:dashmove 1.1s linear infinite}
+    .flow{stroke-dasharray:5 4;animation:dashmove 1.1s linear infinite,fadeIn .4s ease-out .3s both}
     @keyframes dashmove{to{stroke-dashoffset:-9}}
     .pulse{animation:pulse 2.2s ease-in-out infinite}
     @keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
-    @media (prefers-reduced-motion:reduce){.flow,.pulse{animation:none}}
+    .stage{animation:fadeUp .55s ease-out both}
+    .s1{animation-delay:.05s}.s2{animation-delay:.27s}.s3{animation-delay:.49s}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+    @media (prefers-reduced-motion:reduce){.flow,.pulse,.stage{animation:none}}
   </style>
   <rect width="760" height="212" rx="10" fill="#0B0D11" stroke="#202634" stroke-width="1"/>
 
@@ -20,6 +24,7 @@
   <polygon class="pulse" points="514,120 522,124 514,128" fill="#60A5FA"/>
 
   <!-- Stage 01 -->
+  <g class="stage s1">
   <rect x="24" y="58" width="214" height="132" rx="8" fill="#11141B" stroke="#202634" stroke-width="1"/>
   <text x="38" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#93C5FD">01 · LOCAL RUNTIME</text>
   <line x1="38" y1="90" x2="224" y2="90" stroke="#1E2534" stroke-width="1"/>
@@ -27,8 +32,10 @@
   <text x="38" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#CBD5E1">Ollama, llama.cpp, MLX</text>
   <text x="38" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#CBD5E1">ONNX bge-small + int8</text>
   <text x="38" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">Gemini / NIM optional</text>
+  </g>
 
   <!-- Stage 02 -->
+  <g class="stage s2">
   <rect x="274" y="58" width="214" height="132" rx="8" fill="#11141B" stroke="#3B82F6" stroke-width="1.2"/>
   <text x="288" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#93C5FD">02 · VERIFICATION</text>
   <line x1="288" y1="90" x2="474" y2="90" stroke="#1E2534" stroke-width="1"/>
@@ -36,8 +43,10 @@
   <text x="288" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#CBD5E1">BM25 + RRF + SPO NLI</text>
   <text x="288" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#CBD5E1">SHA-256 + temporal log</text>
   <text x="288" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#60A5FA">Recover &lt;=2 or ABSTAIN</text>
+  </g>
 
   <!-- Stage 03 -->
+  <g class="stage s3">
   <rect x="524" y="58" width="212" height="132" rx="8" fill="#11141B" stroke="#202634" stroke-width="1"/>
   <text x="538" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#93C5FD">03 · SYSTEMS &amp; MCP</text>
   <line x1="538" y1="90" x2="722" y2="90" stroke="#1E2534" stroke-width="1"/>
@@ -45,4 +54,5 @@
   <text x="538" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#CBD5E1">Resume Crew, CareerOS-Pro</text>
   <text x="538" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#CBD5E1">4 MCP CLIs, Retell Voice</text>
   <text x="538" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">n8n, Make, CrewAI</text>
+  </g>
 </svg>
