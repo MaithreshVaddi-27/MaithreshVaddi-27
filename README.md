@@ -14,6 +14,10 @@
   <a href="https://www.hackerrank.com/profile/maithreshvaddi16">HackerRank</a>
 </p>
 
+# Maithresh Vaddi — AI/ML & Backend Engineering
+
+Final-year B.Tech CSE student (KMIT, Hyderabad) · Open to AI/ML and Backend Engineering internships, Hyderabad / Remote.
+
 I build local-first AI systems and backend tools in Python and TypeScript. Deterministic code manages routing, filtering, hashing, and state. Language models handle bounded reasoning where claims can be verified or rejected.
 
 <p align="center">
@@ -32,23 +36,27 @@ Interactive stage simulators and architecture notes live at [maithresh.pages.dev
 
 - **[TrustRAG](https://github.com/MaithreshVaddi-27/TrustRAG)** (FastAPI, LangGraph, Qdrant, MongoDB 7, ONNX Runtime)
 
-  An 8-stage local RAG workbench that pairs torch-free ONNX (`bge-small`) embeddings with BM25 reciprocal rank fusion and `int8` reranking. Draft claims are split into SPO triples for NLI checks (`SUPPORTED`, `CONTRADICTED`, `NEUTRAL`), recorded with SHA-256 and temporal audits, and routed through at most two LangGraph recovery passes before returning an answer or `ABSTAIN`. Tested across 86 files (~835 cases), an MCP server interface, prompt tiering for `<=3B` local models, and a k6 load run (`7,282` requests, `p95 9.28ms` under a `300ms` target).
+  Local-first RAG workbench: torch-free ONNX (`bge-small`) embeddings, BM25 fusion, `int8` reranking. Draft claims are split into SPO triples and NLI-checked (`SUPPORTED` / `CONTRADICTED` / `NEUTRAL`), SHA-256 audited, given at most two LangGraph recovery passes, then answered or `ABSTAIN`. ~835 test cases, MCP server interface, k6: 7,282 requests at p95 9.28ms (300ms target).
 
 - **[Agentic DocuChat](https://github.com/MaithreshVaddi-27/MCP_Agentic_DocuChat)** (Ollama, llama.cpp, MLX, ChromaDB, Composio MCP)
 
-  Offline PDF Q&A (`v3.2.1`) designed so replies stay anchored to exact source pages. Validates `%PDF-` magic bytes, fingerprints Chroma collections to reject stale indexes, packs chunks with TOON, shares a single MMR pass between generation and citations, and runs 5 unittest suites (102 cases) with DeepEval checks.
+  Offline PDF Q&A anchored to exact source pages: `%PDF-` magic-byte validation, stale-index fingerprinting, TOON chunk packing, one shared MMR pass for generation and citations. 102 unittest cases with DeepEval checks.
 
 - **[Resume Crew](https://github.com/MaithreshVaddi-27/Resume_Crew)** (CrewAI 1.15.11, MLX-LM, Ollama, Gradio, Docker)
 
-  Evidence-only resume-to-JD matcher (`v1.4.0`) that refuses ungrounded edits and writes 9 artifacts per run (`PDF`, `DOCX`, `MD`, gap report, `run_meta.json`). Ships with staged file writes, auth-gated `GRADIO_SHARE`, `--check-hardware` checks, telemetry disabled, and 8 pytest files (52 cases).
+  Evidence-only resume-to-JD matcher that refuses ungrounded edits; writes 9 artifacts per run (PDF, DOCX, MD, gap report, `run_meta.json`). 52 pytest cases, telemetry disabled, staged writes, `--check-hardware` gate.
 
 - **[CareerOS-Pro](https://github.com/MaithreshVaddi-27/CareerOS-Pro)** (FastAPI, MySQL 8, Qdrant, React 19)
 
-  Self-hosted job tracker pulling from 6 sources plus async `scrape_url()` ingestion (tested on Apple Careers across 16 listings). Uses pure-Python `normalize.py` rules where missing fields stay `unknown`, `url_hash` and `content_hash` deduplication, a LangGraph `human_review` gate, and Gemini CRAFT explanations, checked by 17 test files (~218 functions) and pinned Ruff and `oxlint` rules.
+  Self-hosted job tracker: 6 sources plus async scraping, deterministic normalization where missing fields stay `unknown`, `url_hash`/`content_hash` dedup, LangGraph `human_review` gate before applying. 17 test files (~218 functions), pinned Ruff and `oxlint`.
 
 - **[MCP Agents Suite](https://github.com/MaithreshVaddi-27/MCP_SkillMap_Agent)** (LangChain, LangGraph, Composio MCP, Gemini)
 
   Four multi-turn CLI agents built with retry/backoff and thread memory: [SkillMap](https://github.com/MaithreshVaddi-27/MCP_SkillMap_Agent) (Tavily + JSearch), [SalaryInsights](https://github.com/MaithreshVaddi-27/MCP_SalaryInsights_Agent) (Firecrawl), [CourseFinder](https://github.com/MaithreshVaddi-27/MCP_CourseFinder_Agent) (Tavily + YouTube), and [Inbox Summarizer](https://github.com/MaithreshVaddi-27/MCP_Email_Inbox_Summarizer) (restricted to Gmail drafts).
+
+- **[open-skillbook](https://github.com/MaithreshVaddi-27/open-skillbook)** (Python stdlib only, zero dependencies)
+
+  52 portable `SKILL.md` playbooks for coding agents (Claude Code, Codex, OpenCode, Cursor), each paired with a deterministic auditor instead of a checklist — WCAG contrast, SQL migration locks, auth boundaries, circular imports. 52 golden cases, CI-validated across Ubuntu, macOS, and Windows.
 
 ---
 
@@ -77,7 +85,7 @@ Interactive stage simulators and architecture notes live at [maithresh.pages.dev
 | Area | Primary tools |
 |---|---|
 | Retrieval & Agents | LangGraph, LangChain, CrewAI, Composio MCP, Retell AI, Qdrant, ChromaDB, ONNX Runtime, Ollama, llama.cpp, MLX, Gemini |
-| Backend & Data | Python, TypeScript, SQL, Java, C++, FastAPI, Granian, Flask, Node.js, MySQL 8, MongoDB 7, Redis, SQLite |
+| Backend & Data | Python, TypeScript, SQL, FastAPI, Granian, Flask, Node.js, MySQL 8, MongoDB 7, Redis, SQLite |
 | Automation & Testing | n8n, Make.com, Docker Compose, pytest, Playwright, k6, Ruff, oxlint, Bandit, Trivy, GitHub Actions, React 19, Gradio |
 
 ---
@@ -95,5 +103,5 @@ Final-year B.Tech CSE student at Keshav Memorial Institute of Technology (KMIT),
 </p>
 
 <p align="center">
-  <sub>Open to AI/ML and Backend Engineering internships · Hyderabad, India / Remote · <a href="https://maithresh.pages.dev/"><strong>maithresh.pages.dev</strong></a> · <a href="mailto:maithreshvaddi16@gmail.com">maithreshvaddi16@gmail.com</a></sub>
+  <sub><a href="https://maithresh.pages.dev/"><strong>maithresh.pages.dev</strong></a> · <a href="mailto:maithreshvaddi16@gmail.com">maithreshvaddi16@gmail.com</a></sub>
 </p>
