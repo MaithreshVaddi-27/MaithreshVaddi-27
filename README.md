@@ -84,7 +84,7 @@ Interactive stage simulators and architecture notes live at [maithresh.pages.dev
 
 ## Background & activity
 
-Final-year B.Tech CSE student at Keshav Memorial Institute of Technology (KMIT), Hyderabad (2023-2027, CGPA 7.96/10), with applied training in GenAI/LLM, MCP tooling, and exploratory data analysis through NxtWave, StudyComrade, and Outskill.
+Final-year B.Tech CSE student at Keshav Memorial Institute of Technology (KMIT), Hyderabad (2023-2027, CGPA 8.0/10), with applied training in GenAI/LLM, MCP tooling, and exploratory data analysis through NxtWave, StudyComrade, and Outskill.
 
 <p align="center">
   <picture>
