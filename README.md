@@ -15,7 +15,7 @@
 
 # Maithresh Vaddi — AI/ML & Backend Engineering
 
-Final-year B.Tech CSE student (KMIT, Hyderabad) · Open to AI/ML and Backend Engineering internships, Hyderabad / Remote.
+Final-year B.Tech CSE student (KMIT, Hyderabad) · Open to AI, Generative AI, Agentic AI and Backend internships — Hyderabad first, then Visakhapatnam, Vijayawada, Bengaluru and the rest of South India, on-site, hybrid, or remote.
 
 I build local-first AI tools in Python and TypeScript. Code handles the deterministic parts: routing, filtering, hashing, state. The model only does fuzzy reasoning, and I check its output before it counts as an answer.
 
@@ -43,7 +43,7 @@ Demos and architecture notes: [maithresh.pages.dev/#workbench](https://maithresh
 
 - **[TrustRAG](https://github.com/MaithreshVaddi-27/TrustRAG)**
 
-  I built TrustRAG because a fluent answer with a fake citation is worse than no answer at all. Every claim is checked against retrieved evidence first: supported, contradicted, or withheld (`ABSTAIN`). ~835 test cases, and a load test held p95 at 9.28ms against a 300ms target.
+  I built TrustRAG because a fluent answer with a fake citation is worse than no answer at all. Every claim is checked against retrieved evidence first: supported, contradicted, or withheld (`ABSTAIN`). 827 test cases, and a load test held p95 at 9.28ms against a 300ms target.
 
 - **[Agentic DocuChat](https://github.com/MaithreshVaddi-27/MCP_Agentic_DocuChat)**
 
@@ -79,7 +79,7 @@ Demos and architecture notes: [maithresh.pages.dev/#workbench](https://maithresh
 <summary>Portfolio, college projects & audio</summary>
 <br>
 
-- **[maithresh.sh](https://github.com/MaithreshVaddi-27/maithresh.sh)**: the portfolio site behind [maithresh.pages.dev](https://maithresh.pages.dev/), built with React, Vite, GSAP, and Lenis.
+- **[maithresh.sh](https://github.com/MaithreshVaddi-27/maithresh.sh)**: the portfolio site behind [maithresh.pages.dev](https://maithresh.pages.dev/), built with React, Vite, and the Astryx Design System.
 - **[CrimeSleuth](https://github.com/MaithreshVaddi-27/CrimeSleuth)** and **[SignatureSense](https://github.com/MaithreshVaddi-27/SignatureSense)**: college team projects from KMIT. A forensic case tool that summarizes evidence with Gemini, and a signature classifier built on TensorFlow/Keras.
 - **[F5-tts-podcast-generator](https://github.com/MaithreshVaddi-27/F5-tts-podcast-generator)**: voice cloning and podcast generation in a Kaggle notebook, with a small Gradio UI.
 
@@ -95,7 +95,7 @@ The short version, by job:
 |---|---|
 | AI, retrieval & agents | LangGraph, LangChain, CrewAI, MCP, Qdrant, ChromaDB, ONNX Runtime, Ollama, llama.cpp, MLX, Gemini, Retell AI |
 | Backend & data | Python, TypeScript, FastAPI, Flask, Node.js, SQLAlchemy, MySQL, MongoDB, Redis, SQLite |
-| Frontend | React, Vite, Tailwind CSS; GSAP and Lenis on my portfolio |
+| Frontend | React, Vite, Astryx |
 | Automation & testing | n8n, Make, Docker, pytest, Vitest, Playwright, k6, Ruff, GitHub Actions |
 
 ---
