@@ -10,7 +10,9 @@
     .f4{animation:fadeUp .55s ease-out .32s both}
     @keyframes fadeUp{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
     @keyframes fadeIn{from{opacity:0}to{opacity:1}}
-    @media (prefers-reduced-motion:reduce){.bar,.f0,.f1,.f2,.f3,.f4{animation:none}}
+    .draw{stroke-dasharray:100;animation:drawmove .8s cubic-bezier(.16,1,.3,1) .38s both}
+    @keyframes drawmove{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+    @media (prefers-reduced-motion:reduce){.bar,.f0,.f1,.f2,.f3,.f4,.draw{animation:none}}
   </style>
   <rect width="760" height="176" rx="10" fill="#0B0D11" stroke="#202634" stroke-width="1"/>
 
@@ -25,6 +27,7 @@
   <line class="f1" x1="26" y1="52" x2="734" y2="52" stroke="#202634" stroke-width="1"/>
 
   <text class="f2" x="26" y="96" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="400" letter-spacing="-0.6" fill="#F4F2ED">Maithresh Vaddi</text>
+  <line class="draw" x1="26" y1="104" x2="236" y2="104" stroke="#60A5FA" stroke-width="2" pathLength="100"/>
   <text class="f3" x="26" y="128" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic" font-weight="400" letter-spacing="-0.3" fill="#60A5FA">Verifiable AI systems, built from first principles.</text>
   <text class="f4" x="26" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1">Local-first RAG pipelines, MCP tool servers, and deterministic Python/TypeScript backends.</text>
 </svg>

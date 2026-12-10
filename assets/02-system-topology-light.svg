@@ -9,7 +9,7 @@
     .s1{animation-delay:.05s}.s2{animation-delay:.27s}.s3{animation-delay:.49s}
     @keyframes fadeUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
     @keyframes fadeIn{from{opacity:0}to{opacity:1}}
-    @media (prefers-reduced-motion:reduce){.flow,.pulse,.stage{animation:none}}
+    @media (prefers-reduced-motion:reduce){.flow,.pulse,.stage{animation:none}.packet{display:none}}
   </style>
   <rect width="760" height="212" rx="10" fill="#FAF8F4" stroke="#DED8CC" stroke-width="1"/>
 
@@ -20,8 +20,24 @@
   <!-- Connectors -->
   <line class="flow" x1="238" y1="124" x2="266" y2="124" stroke="#2563EB" stroke-width="1.5"/>
   <polygon class="pulse" points="264,120 272,124 264,128" fill="#1D4ED8"/>
+  <circle class="packet" r="2.6" fill="#1D4ED8">
+    <animateMotion dur="1.5s" begin="0s" repeatCount="indefinite" path="M240 124 H264"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="1.5s" begin="0s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="packet" r="2.6" fill="#1D4ED8">
+    <animateMotion dur="1.5s" begin="-0.75s" repeatCount="indefinite" path="M240 124 H264"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="1.5s" begin="-0.75s" repeatCount="indefinite"/>
+  </circle>
   <line class="flow" x1="488" y1="124" x2="516" y2="124" stroke="#2563EB" stroke-width="1.5"/>
   <polygon class="pulse" points="514,120 522,124 514,128" fill="#1D4ED8"/>
+  <circle class="packet" r="2.6" fill="#1D4ED8">
+    <animateMotion dur="1.5s" begin="-0.4s" repeatCount="indefinite" path="M490 124 H514"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="1.5s" begin="-0.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="packet" r="2.6" fill="#1D4ED8">
+    <animateMotion dur="1.5s" begin="-1.15s" repeatCount="indefinite" path="M490 124 H514"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="1.5s" begin="-1.15s" repeatCount="indefinite"/>
+  </circle>
 
   <!-- Stage 01 -->
   <g class="stage s1">
