@@ -55,7 +55,7 @@
   <rect x="274" y="58" width="214" height="132" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.2"/>
   <text x="288" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#1D4ED8">02 · VERIFICATION</text>
   <line x1="288" y1="90" x2="474" y2="90" stroke="#EFECE5" stroke-width="1"/>
-  <text x="288" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#14161A">TrustRAG &amp; DocuChat</text>
+  <text x="288" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#14161A">Citelatch &amp; DocuChat</text>
   <text x="288" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#374151">BM25 + RRF + SPO NLI</text>
   <text x="288" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#374151">SHA-256 + temporal log</text>
   <text x="288" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#1D4ED8">Recover &lt;=2 or ABSTAIN</text>

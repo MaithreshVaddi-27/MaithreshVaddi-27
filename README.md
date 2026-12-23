@@ -41,9 +41,9 @@ I build local-first AI tools in Python and TypeScript. Code handles the determin
 
 Demos and architecture notes: [maithresh.pages.dev/#workbench](https://maithresh.pages.dev/#workbench).
 
-- **[TrustRAG](https://github.com/MaithreshVaddi-27/TrustRAG)**
+- **[Citelatch](https://github.com/MaithreshVaddi-27/Citelatch/tree/feature/citelatch-rebrand)**
 
-  I built TrustRAG because a fluent answer with a fake citation is worse than no answer at all. Every claim is checked against retrieved evidence first: supported, contradicted, or withheld (`ABSTAIN`). 827 test cases, and a load test held p95 at 9.28ms against a 300ms target.
+  I built Citelatch because a fluent answer with a fake citation is worse than no answer at all. Every claim is checked against retrieved evidence first: supported, contradicted, or withheld (`ABSTAIN`). On the frozen 27-query baseline (2026-12-23), Ollama `granite4.2:3b` matched 22/27 answer-or-abstain outcomes (0.8148, +18.5pp over MLX Llama 3.2 3B) with citation correctness 0.7632 and Recall@8 0.9583, and the offline RAGTruth bootstrap reproduced bit-for-bit (AUROC 0.293603). 1,176 backend and 134 frontend tests pass.
 
 - **[Agentic DocuChat](https://github.com/MaithreshVaddi-27/MCP_Agentic_DocuChat)**
 
